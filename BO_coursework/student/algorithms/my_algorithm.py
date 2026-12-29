@@ -1,5 +1,5 @@
 """My algorithm. Written from project.ipynb — edit it there, this file is overwritten."""
-
+# SHARLOTT
 import numpy as np
 
 # Full names (like onImperial ID card) and CIDs of everyone in your group. Your results are reported under these names.
